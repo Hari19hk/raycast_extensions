@@ -218,6 +218,13 @@
       "description": "Skips to the previous chapter in YouTube Music.",
       "mode": "no-view",
       "disabledByDefault": true
+    },
+    {
+      "name": "setup-zen-bridge",
+      "title": "Setup Zen / Firefox Bridge",
+      "subtitle": "YouTube Music",
+      "description": "Configures the native messaging host to control YouTube Music in Zen Browser and Firefox.",
+      "mode": "no-view"
     }
   ],
   "dependencies": {

@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Controller for YouTube Music (Raycast)",
+  "version": "1.0.1",
+  "description": "Bridges Raycast with YouTube Music in Zen Browser and Firefox",
+  "icons": {
+    "128": "icon.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-music-raycast@local",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "nativeMessaging",
+    "tabs",
+    "*://music.youtube.com/*",
+    "*://www.youtube.com/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  }
+}

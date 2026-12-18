@@ -42,6 +42,14 @@ Install **Ardia → Settings → Plugins → Command Line**, select Ardia in the
 
 ![Chrome/Chromium: Allow JavaScript from Apple Events in View → Developer](media/chromium-allow-js.png)
 
+### Zen Browser or Firefox
+
+Because Gecko-based browsers (Zen, Firefox) do not expose tab automation via AppleScript, communication is handled via a lightweight native bridge:
+
+1. Install the companion add-on from [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/ytm-raycast-bridge/).
+2. Run the **Setup Zen / Firefox Bridge** command in Raycast (or simply trigger any YouTube Music command; Raycast will automatically register the native host).
+3. Select **Zen** or **Firefox** in the extension preferences.
+
 After enabling this setting, pick the same browser (or WebCatalog app) in the extension’s **Browser where YouTube Music opened** preference.
 
 ---

@@ -1,5 +1,10 @@
 # YouTube Music Changelog
 
+## [Add Zen Browser and Firefox Support] - {PR_MERGE_DATE}
+
+- Added: Native messaging bridge support for Gecko-based browsers (Zen Browser, Firefox, Floorp, LibreWolf, Waterfox), with automatic setup and a `Setup Zen / Firefox Bridge` command.
+- Improved: Clear, actionable warning toasts when the browser is closed, the YouTube Music tab is inactive/unloaded, or no matching tab is open (respecting the `URL Preference` setting).
+
 ## [Ardia Browser Support] - 2026-12-03
 
 - Added support for controlling playback in Ardia. Install **Command Line** from **Ardia → Settings → Plugins**, then select Ardia in the extension preferences. No Apple Events setup is required for Ardia.
